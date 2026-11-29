@@ -1,22 +1,31 @@
 {
    "patchNotes":[
       {
-         "version":"2.0.6",
-         "date":"11/20/2026",
-         "titleKey":"Achievements & Polish",
+         "version":"2.0.7",
+         "date":"11/29/2026",
+         "titleKey":"Rebalance & New Look",
          "sections":[
             {
                "type":"features",
                "itemKeys":[
-                  "New Achievements system."
+                  "New champion abilities.",
+                  "New menu animations.",
+                  "New sound for invalid tower placement.",
+                  "Vibration setting now available in-game."
                ]
             },
             {
                "type":"improvements",
                "itemKeys":[
-                  "Improved scrollbars.",
-                  "Endless map selection panel fixes.",
-                  "Various stability fixes."
+                  "Rebalanced towers, power-ups, levels and champions.",
+                  "Reduced wave rewards in Endless mode.",
+                  "Soundcheck now lasts 30 seconds before every wave.",
+                  "Redesigned victory, defeat and login screens.",
+                  "Improved profile, level selection, power-up, tutorial and credits panels.",
+                  "Targeting mode is now changed with a button instead of a list.",
+                  "Lightly reworked dialogues.",
+                  "Fixed Zyrcon account linking.",
+                  "Fixed collisions on level 2."
                ]
             }
          ]
