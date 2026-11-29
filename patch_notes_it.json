@@ -1,22 +1,31 @@
 {
    "patchNotes":[
       {
-         "version":"2.0.6",
-         "date":"20/11/2026",
-         "titleKey":"Achievement e Rifiniture",
+         "version":"2.0.7",
+         "date":"29/11/2026",
+         "titleKey":"Bilanciamento e Nuovo Look",
          "sections":[
             {
                "type":"features",
                "itemKeys":[
-                  "Nuovo sistema di Achievement."
+                  "Nuove abilità per i champion.",
+                  "Nuove animazioni dei menu.",
+                  "Nuovo suono per il posizionamento non valido delle torri.",
+                  "Impostazione vibrazione ora disponibile anche in partita."
                ]
             },
             {
                "type":"improvements",
                "itemKeys":[
-                  "Scrollbar migliorate.",
-                  "Correzioni al pannello di selezione mappa Endless.",
-                  "Varie correzioni di stabilità."
+                  "Ribilanciati torri, potenziamenti, livelli e champion.",
+                  "Ridotte le ricompense delle ondate in modalità Endless.",
+                  "Il Soundcheck ora dura 30 secondi prima di ogni ondata.",
+                  "Rinnovate le schermate di vittoria, sconfitta e login.",
+                  "Migliorati i pannelli profilo, selezione livello, potenziamenti, tutorial e crediti.",
+                  "La modalità di targeting ora si cambia con un pulsante invece che da una lista.",
+                  "Dialoghi leggermente rivisti.",
+                  "Corretto il collegamento dell'account Zyrcon.",
+                  "Corrette le collisioni nel livello 2."
                ]
             }
          ]
